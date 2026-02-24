@@ -1,3 +1,3 @@
-﻿namespace WebApplication2.Services;
+﻿namespace MinimalApiApp.Services;
 
 public sealed class ConflictException(string message) : Exception(message);

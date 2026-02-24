@@ -1,0 +1,20 @@
+﻿using System.ComponentModel.DataAnnotations;
+
+namespace MinimalApiApp.Persistence
+{
+    public sealed class Faculty
+    {
+        [Key] public int FacultyID { get; set; }
+
+        [StringLength(100)] public required string FacultyName { get; set; }
+
+        [StringLength(100)] public required string Email { get; set; }
+
+        [StringLength(15)] public required string Phone { get; set; }
+
+        [StringLength(100)] public required string Department { get; set; }
+
+        public required DateOnly? HireDate { get; set; }
+        public required bool IsActive { get; set; }
+    }
+}

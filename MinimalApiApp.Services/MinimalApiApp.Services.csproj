@@ -6,4 +6,9 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\MinimalApiApp.Core\MinimalApiApp.Core.csproj" />
+    <ProjectReference Include="..\MinimalApiApp.Persistence\MinimalApiApp.Persistence.csproj" />
+  </ItemGroup>
+
 </Project>

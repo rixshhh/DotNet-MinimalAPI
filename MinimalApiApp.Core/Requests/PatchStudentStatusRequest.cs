@@ -1,6 +1,6 @@
 ﻿using System.ComponentModel.DataAnnotations;
 
-namespace WebApplication2.DTOs;
+namespace MinimalApiApp.Core.Requests;
 
 public class PatchStudentStatusRequest
 {

@@ -10,4 +10,9 @@
     <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="10.0.3" />
   </ItemGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\MinimalApiApp.Persistence\MinimalApiApp.Persistence.csproj" />
+    <ProjectReference Include="..\MinimalApiApp.Services\MinimalApiApp.Services.csproj" />
+  </ItemGroup>
+
 </Project>

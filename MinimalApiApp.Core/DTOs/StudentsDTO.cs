@@ -1,4 +1,4 @@
-﻿namespace WebApplication2.DTOs;
+﻿namespace MinimalApiApp.Core.DTOs;
 
 public sealed class StudentsDTO(
     int StudentID,
