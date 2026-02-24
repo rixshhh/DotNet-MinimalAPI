@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="MinimalApiApp.Core/MinimalApiApp.Core.csproj" />
+  <Project Path="MinimalApiApp.Persistence/MinimalApiApp.Persistence.csproj" />
+  <Project Path="MinimalApiApp.Services/MinimalApiApp.Services.csproj" />
+  <Project Path="MinimalApiApp.Web/MinimalApiApp.Web.csproj" />
+</Solution>
